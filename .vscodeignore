@@ -1,0 +1,5 @@
+tools/**
+.vscode/**
+*.vsix
+.gitignore
+samples/**

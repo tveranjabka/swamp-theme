@@ -1,0 +1,46 @@
+{
+  "name": "swamp-theme",
+  "displayName": "Swamp",
+  "description": "Тёмная тема для C++: подсветка кода Darcula (JetBrains/CLion), интерфейс Gruvbox Dark Soft.",
+  "version": "2.2.1",
+  "publisher": "tveran",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "c++",
+    "cpp",
+    "darcula",
+    "gruvbox",
+    "clion",
+    "jetbrains"
+  ],
+  "galleryBanner": {
+    "color": "#32302F",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Swamp",
+        "uiTheme": "vs-dark",
+        "path": "./themes/swamp-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tveranjabka/swamp-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tveranjabka/swamp-theme/issues"
+  },
+  "homepage": "https://github.com/tveranjabka/swamp-theme#readme"
+}
