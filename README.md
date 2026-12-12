@@ -1,48 +1,59 @@
 # Swamp
 
-Тёмная тема VS Code для C++: подсветка кода — **Darcula** (JetBrains / CLion),
-окружение (фон, проводник, вкладки, панели, терминал) — **Gruvbox Dark Soft**.
+A dark VS Code theme for C++: **Darcula** (JetBrains / CLion) syntax colors on top of a
+**Gruvbox Dark Soft** workbench (background, explorer, tabs, panels, terminal).
 
-## Код (Darcula)
+## Code (Darcula-based)
 
-| Что | Цвет |
+| Element | Color |
 |---|---|
-| Обычный текст, операторы | `#A9B7C6` |
-| Переменные, параметры, поля классов | `#EDE5CF` (глобальные/статические — *курсив*) |
-| Ключевые слова, `true/false/nullptr/this`, `;` `,` | `#CC7832` |
-| Функции и методы | `#FFC66D` |
-| Классы, структуры, union | `#FABD2F` |
-| Namespace | `#B5B6E3` |
-| Параметры шаблонов | `#20999D` |
-| `#include`, `#define`, `#pragma`, атрибуты `[[...]]` | `#908B25` |
-| Имена макросов, enum-типы и их значения | `#BEF28A` |
-| Строки | `#6A8759` |
-| Числа | `#6897BB` |
-| Комментарии | `#808080` |
-| Doc-комментарии (Doxygen) | `#629755` *курсив* |
+| Plain text, operators | `#A9B7C6` |
+| Variables, parameters, class fields | `#EDE5CF` (globals/statics in *italic*) |
+| Keywords, `true/false/nullptr/this`, `;` `,` | `#CC7832` |
+| Functions and methods | `#FFC66D` |
+| Classes, structs, unions | `#FABD2F` |
+| Namespaces | `#B5B6E3` |
+| Template parameters | `#20999D` |
+| `#include`, `#define`, `#pragma`, `[[attributes]]` | `#908B25` |
+| Macro names, enum types and enumerators | `#BEF28A` |
+| Strings | `#6A8759` |
+| Numbers | `#6897BB` |
+| Comments | `#808080` |
+| Doc comments (Doxygen) | `#629755` *italic* |
 
-## Окружение (Gruvbox Dark Soft)
+## Workbench (Gruvbox Dark Soft)
 
-Фон `#32302F`, панели `#3C3836`, текст интерфейса `#EBDBB2`, акцент вкладок `#D65D0E`.
+Background `#32302F`, panels `#3C3836`, UI text `#EBDBB2`, active tab accent `#D65D0E`.
 
-## Семантическая подсветка
+## Semantic highlighting
 
-Глобальные/локальные переменные, поля, параметры шаблонов и макросы различаются
-только при семантической подсветке — её дают расширения **Microsoft C/C++** или **clangd**.
-В `settings.json` должно быть `"editor.semanticHighlighting.enabled": true` (по умолчанию так).
+Telling apart globals vs. locals, fields, template parameters and macros requires
+semantic highlighting, provided by the **Microsoft C/C++** or **clangd** extension.
+Make sure `"editor.semanticHighlighting.enabled": true` is set in `settings.json` (it is by default).
 
-## Установка
+## Installation
 
-```
-code --install-extension swamp-theme-2.2.1.vsix
-```
-Затем **Ctrl+K Ctrl+T** → **Swamp**. Пример для проверки цветов — `samples/demo.cpp`.
+Download the `.vsix` from [Releases](https://github.com/tveranjabka/swamp-theme/releases), then either:
 
-## Правка цветов
+- In VS Code: **Extensions** (Ctrl+Shift+X) → **⋯** → **Install from VSIX...**
+- Or from a terminal:
+  ```
+  code --install-extension swamp-theme-2.2.1.vsix
+  ```
 
-Палитры `G` (Gruvbox) и `D` (Darcula) — в начале `tools/build_theme.py`.
+Then pick the theme: **Ctrl+K Ctrl+T** → **Swamp**.
+Open `samples/demo.cpp` to check the colors.
+
+## Customizing colors
+
+The palettes `G` (Gruvbox) and `D` (Darcula) are at the top of `tools/build_theme.py`.
+After editing, rebuild the theme and the package:
 
 ```
 python3 tools/build_theme.py
 npx @vscode/vsce package
 ```
+
+## License
+
+[MIT](LICENSE)
