@@ -3,3 +3,4 @@ tools/**
 *.vsix
 .gitignore
 samples/**
+**/__pycache__/**

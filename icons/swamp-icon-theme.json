@@ -1,0 +1,256 @@
+{
+  "iconDefinitions": {
+    "c": {
+      "iconPath": "./svg/c.svg"
+    },
+    "cpp": {
+      "iconPath": "./svg/cpp.svg"
+    },
+    "h": {
+      "iconPath": "./svg/h.svg"
+    },
+    "hpp": {
+      "iconPath": "./svg/hpp.svg"
+    },
+    "build": {
+      "iconPath": "./svg/build.svg"
+    },
+    "asm": {
+      "iconPath": "./svg/asm.svg"
+    },
+    "ld": {
+      "iconPath": "./svg/ld.svg"
+    },
+    "ioc": {
+      "iconPath": "./svg/ioc.svg"
+    },
+    "data": {
+      "iconPath": "./svg/data.svg"
+    },
+    "doc": {
+      "iconPath": "./svg/doc.svg"
+    },
+    "py": {
+      "iconPath": "./svg/py.svg"
+    },
+    "file": {
+      "iconPath": "./svg/file.svg"
+    },
+    "folder_A89984": {
+      "iconPath": "./svg/folder_A89984.svg"
+    },
+    "folder_A89984_open": {
+      "iconPath": "./svg/folder_A89984_open.svg"
+    },
+    "folder_CC7832": {
+      "iconPath": "./svg/folder_CC7832.svg"
+    },
+    "folder_CC7832_open": {
+      "iconPath": "./svg/folder_CC7832_open.svg"
+    },
+    "folder_D8A657": {
+      "iconPath": "./svg/folder_D8A657.svg"
+    },
+    "folder_D8A657_open": {
+      "iconPath": "./svg/folder_D8A657_open.svg"
+    },
+    "folder_6FB3A6": {
+      "iconPath": "./svg/folder_6FB3A6.svg"
+    },
+    "folder_6FB3A6_open": {
+      "iconPath": "./svg/folder_6FB3A6_open.svg"
+    },
+    "folder_908B25": {
+      "iconPath": "./svg/folder_908B25.svg"
+    },
+    "folder_908B25_open": {
+      "iconPath": "./svg/folder_908B25_open.svg"
+    },
+    "folder_B5B6E3": {
+      "iconPath": "./svg/folder_B5B6E3.svg"
+    },
+    "folder_B5B6E3_open": {
+      "iconPath": "./svg/folder_B5B6E3_open.svg"
+    },
+    "folder_5A524C": {
+      "iconPath": "./svg/folder_5A524C.svg"
+    },
+    "folder_5A524C_open": {
+      "iconPath": "./svg/folder_5A524C_open.svg"
+    },
+    "folder_83A598": {
+      "iconPath": "./svg/folder_83A598.svg"
+    },
+    "folder_83A598_open": {
+      "iconPath": "./svg/folder_83A598_open.svg"
+    },
+    "folder_BEF28A": {
+      "iconPath": "./svg/folder_BEF28A.svg"
+    },
+    "folder_BEF28A_open": {
+      "iconPath": "./svg/folder_BEF28A_open.svg"
+    },
+    "folder_A9B665": {
+      "iconPath": "./svg/folder_A9B665.svg"
+    },
+    "folder_A9B665_open": {
+      "iconPath": "./svg/folder_A9B665_open.svg"
+    },
+    "folder_D3869B": {
+      "iconPath": "./svg/folder_D3869B.svg"
+    },
+    "folder_D3869B_open": {
+      "iconPath": "./svg/folder_D3869B_open.svg"
+    },
+    "folder_89B482": {
+      "iconPath": "./svg/folder_89B482.svg"
+    },
+    "folder_89B482_open": {
+      "iconPath": "./svg/folder_89B482_open.svg"
+    },
+    "git": {
+      "iconPath": "./svg/git.svg"
+    },
+    "gitlab": {
+      "iconPath": "./svg/gitlab.svg"
+    },
+    "csv": {
+      "iconPath": "./svg/csv.svg"
+    },
+    "yaml": {
+      "iconPath": "./svg/yaml.svg"
+    },
+    "toml": {
+      "iconPath": "./svg/toml.svg"
+    },
+    "xml": {
+      "iconPath": "./svg/xml.svg"
+    },
+    "folder_git": {
+      "iconPath": "./svg/folder_git.svg"
+    },
+    "folder_git_open": {
+      "iconPath": "./svg/folder_git_open.svg"
+    },
+    "folder_gitlab": {
+      "iconPath": "./svg/folder_gitlab.svg"
+    },
+    "folder_gitlab_open": {
+      "iconPath": "./svg/folder_gitlab_open.svg"
+    }
+  },
+  "file": "file",
+  "folder": "folder_A89984",
+  "folderExpanded": "folder_A89984_open",
+  "fileExtensions": {
+    "c": "c",
+    "cpp": "cpp",
+    "cc": "cpp",
+    "cxx": "cpp",
+    "h": "h",
+    "hpp": "hpp",
+    "hh": "hpp",
+    "hxx": "hpp",
+    "s": "asm",
+    "S": "asm",
+    "asm": "asm",
+    "ld": "ld",
+    "ioc": "ioc",
+    "cmake": "build",
+    "mk": "build",
+    "json": "data",
+    "jsonc": "data",
+    "yaml": "yaml",
+    "yml": "yaml",
+    "xml": "xml",
+    "toml": "toml",
+    "md": "doc",
+    "txt": "doc",
+    "rst": "doc",
+    "py": "py",
+    "csv": "csv",
+    "tsv": "csv",
+    "xsd": "xml",
+    "svd": "xml",
+    "launch": "xml",
+    "gitignore": "git",
+    "gitattributes": "git",
+    "gitmodules": "git",
+    "gitkeep": "git"
+  },
+  "fileNames": {
+    "cmakelists.txt": "build",
+    "makefile": "build",
+    "CMakeLists.txt": "build",
+    "Makefile": "build",
+    "CMakePresets.json": "build",
+    ".gitignore": "git",
+    ".gitattributes": "git",
+    ".gitmodules": "git",
+    ".gitkeep": "git",
+    ".git-blame-ignore-revs": "git",
+    ".mailmap": "git",
+    ".gitlab-ci.yml": "gitlab",
+    ".gitlab-ci.yaml": "gitlab",
+    ".gitlab-ci-local.yml": "gitlab"
+  },
+  "folderNames": {
+    "Core": "folder_CC7832",
+    "Inc": "folder_D8A657",
+    "include": "folder_D8A657",
+    "Src": "folder_6FB3A6",
+    "src": "folder_6FB3A6",
+    "Drivers": "folder_908B25",
+    "Middlewares": "folder_908B25",
+    "lib": "folder_908B25",
+    "libs": "folder_908B25",
+    "third_party": "folder_908B25",
+    "App": "folder_B5B6E3",
+    "app": "folder_B5B6E3",
+    "build": "folder_5A524C",
+    "Debug": "folder_5A524C",
+    "Release": "folder_5A524C",
+    "out": "folder_5A524C",
+    ".vscode": "folder_83A598",
+    "cmake": "folder_BEF28A",
+    "docs": "folder_A9B665",
+    "doc": "folder_A9B665",
+    "test": "folder_D3869B",
+    "tests": "folder_D3869B",
+    "scripts": "folder_89B482",
+    "tools": "folder_89B482",
+    ".git": "folder_git",
+    ".gitlab": "folder_gitlab",
+    ".github": "folder_git"
+  },
+  "folderNamesExpanded": {
+    "Core": "folder_CC7832_open",
+    "Inc": "folder_D8A657_open",
+    "include": "folder_D8A657_open",
+    "Src": "folder_6FB3A6_open",
+    "src": "folder_6FB3A6_open",
+    "Drivers": "folder_908B25_open",
+    "Middlewares": "folder_908B25_open",
+    "lib": "folder_908B25_open",
+    "libs": "folder_908B25_open",
+    "third_party": "folder_908B25_open",
+    "App": "folder_B5B6E3_open",
+    "app": "folder_B5B6E3_open",
+    "build": "folder_5A524C_open",
+    "Debug": "folder_5A524C_open",
+    "Release": "folder_5A524C_open",
+    "out": "folder_5A524C_open",
+    ".vscode": "folder_83A598_open",
+    "cmake": "folder_BEF28A_open",
+    "docs": "folder_A9B665_open",
+    "doc": "folder_A9B665_open",
+    "test": "folder_D3869B_open",
+    "tests": "folder_D3869B_open",
+    "scripts": "folder_89B482_open",
+    "tools": "folder_89B482_open",
+    ".git": "folder_git_open",
+    ".gitlab": "folder_gitlab_open",
+    ".github": "folder_git_open"
+  },
+  "hidesExplorerArrows": false
+}

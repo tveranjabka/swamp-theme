@@ -1,46 +1,86 @@
 {
-  "name": "swamp-theme",
-  "displayName": "Swamp",
-  "description": "Тёмная тема для C++: подсветка кода Darcula (JetBrains/CLion), интерфейс Gruvbox Dark Soft.",
-  "version": "2.2.1",
-  "publisher": "tveran",
-  "license": "MIT",
-  "icon": "icon.png",
-  "engines": {
-    "vscode": "^1.75.0"
-  },
-  "categories": [
-    "Themes"
-  ],
-  "keywords": [
-    "theme",
-    "dark",
-    "c++",
-    "cpp",
-    "darcula",
-    "gruvbox",
-    "clion",
-    "jetbrains"
-  ],
-  "galleryBanner": {
-    "color": "#32302F",
-    "theme": "dark"
-  },
-  "contributes": {
-    "themes": [
-      {
-        "label": "Swamp",
-        "uiTheme": "vs-dark",
-        "path": "./themes/swamp-color-theme.json"
-      }
-    ]
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/tveranjabka/swamp-theme.git"
-  },
-  "bugs": {
-    "url": "https://github.com/tveranjabka/swamp-theme/issues"
-  },
-  "homepage": "https://github.com/tveranjabka/swamp-theme#readme"
+	"name": "swamp-theme",
+	"displayName": "Swamp",
+	"description": "Warm dark theme for C/C++ and embedded: Darcula-style syntax, 7 background presets and the Swamp Icons file icon theme.",
+	"version": "3.0.0",
+	"publisher": "tveran",
+	"license": "MIT",
+	"icon": "icon.png",
+	"engines": {
+		"vscode": "^1.75.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"dark",
+		"warm",
+		"c",
+		"c++",
+		"cpp",
+		"embedded",
+		"stm32",
+		"darcula",
+		"icons",
+		"icon-theme"
+	],
+	"galleryBanner": {
+		"color": "#1A1814",
+		"theme": "dark"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Swamp",
+				"uiTheme": "vs-dark",
+				"path": "./themes/swamp-color-theme.json"
+			},
+			{
+				"label": "Swamp · Bog Oak",
+				"uiTheme": "vs-dark",
+				"path": "./themes/swamp-oak.json"
+			},
+			{
+				"label": "Swamp · Old Wine",
+				"uiTheme": "vs-dark",
+				"path": "./themes/swamp-wine.json"
+			},
+			{
+				"label": "Swamp · Khaki",
+				"uiTheme": "vs-dark",
+				"path": "./themes/swamp-khaki.json"
+			},
+			{
+				"label": "Swamp · Forest Dusk",
+				"uiTheme": "vs-dark",
+				"path": "./themes/swamp-forest.json"
+			},
+			{
+				"label": "Swamp · Storm Slate",
+				"uiTheme": "vs-dark",
+				"path": "./themes/swamp-slate.json"
+			},
+			{
+				"label": "Swamp · Obsidian",
+				"uiTheme": "vs-dark",
+				"path": "./themes/swamp-obsidian.json"
+			}
+		],
+		"iconThemes": [
+			{
+				"id": "swamp-icons",
+				"label": "Swamp Icons",
+				"path": "./icons/swamp-icon-theme.json"
+			}
+		]
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/tveranjabka/swamp-theme.git"
+	},
+	"bugs": {
+		"url": "https://github.com/tveranjabka/swamp-theme/issues"
+	},
+	"homepage": "https://github.com/tveranjabka/swamp-theme#readme"
 }
