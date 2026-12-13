@@ -712,7 +712,7 @@
         "meta.block.enum entity.name.type"
       ],
       "settings": {
-        "foreground": "#BEF28A"
+        "foreground": "#FABD2F"
       }
     },
     {
@@ -955,7 +955,7 @@
     "class": "#FABD2F",
     "struct": "#FABD2F",
     "union": "#FABD2F",
-    "enum": "#BEF28A",
+    "enum": "#FABD2F",
     "interface": "#FABD2F",
     "type": "#FABD2F",
     "concept": "#FABD2F",

@@ -2,7 +2,7 @@
 	"name": "swamp-theme",
 	"displayName": "Swamp",
 	"description": "Warm dark theme for C/C++ and embedded: Darcula-style syntax, 7 background presets and the Swamp Icons file icon theme.",
-	"version": "3.0.0",
+	"version": "3.0.1",
 	"publisher": "tveran",
 	"license": "MIT",
 	"icon": "icon.png",

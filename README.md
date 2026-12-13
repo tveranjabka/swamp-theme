@@ -66,10 +66,10 @@ Semantic colors come from the **Microsoft C/C++** or **clangd** extension.
 | Numbers | `#FE8019` |
 | `,` and `;` | `#6897BB` |
 | Functions | `#FFC66D` |
-| Types, classes, structs | `#FABD2F` |
+| Types, classes, structs, enums | `#FABD2F` |
 | Variables, fields, parameters | `#EDE5CF` (globals and statics in *italic*) |
 | `typename` / template parameters | `#F5B97F` / `#E8913A` |
-| Macros, enums | `#BEF28A` |
+| Macros, enumerators, `constexpr` constants | `#BEF28A` |
 | Preprocessor, attributes | `#908B25` |
 | Namespaces | `#B5B6E3` |
 | Strings | `#6A8759` |
