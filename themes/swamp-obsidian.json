@@ -1016,6 +1016,22 @@
     },
     "*.unused": {
       "foreground": "#808080"
-    }
+    },
+    "variable.readonly": "#BEF28A",
+    "variable.readonly.static": "#BEF28A",
+    "variable.readonly.global": "#BEF28A",
+    "variable.readonly.globalScope": "#BEF28A",
+    "variable.readonly.fileScope": "#BEF28A",
+    "variable.readonly.functionScope": "#BEF28A",
+    "variable.readonly.classScope": "#BEF28A",
+    "variable.readonly.local": "#BEF28A",
+    "property.readonly": "#BEF28A",
+    "property.readonly.static": "#BEF28A",
+    "property.readonly.global": "#BEF28A",
+    "property.readonly.globalScope": "#BEF28A",
+    "property.readonly.fileScope": "#BEF28A",
+    "property.readonly.functionScope": "#BEF28A",
+    "property.readonly.classScope": "#BEF28A",
+    "property.readonly.local": "#BEF28A"
   }
 }
